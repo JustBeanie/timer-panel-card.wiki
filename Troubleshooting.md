@@ -70,9 +70,9 @@ double taps, and Assist are not implemented by this card.
 ## “Add time” does not work
 
 [`timer.change`](https://www.home-assistant.io/actions/timer.change/) works only on an active
-timer and cannot extend the remaining time past the duration used when starting it. Open the
-header's timer dialog to resume a paused timer. For a larger new duration, use `timer.start`
-with that duration or a script that implements your intended adjustment.
+timer. Open the header's timer dialog to resume a paused timer. Home Assistant 2026.12 and newer
+can extend the timer beyond its starting duration. In 2026.11 and older, use `timer.start` with a
+larger duration to restart the countdown, or use a script for custom adjustment behavior.
 
 ## The timer ended, but my device is still on
 

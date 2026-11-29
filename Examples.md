@@ -32,9 +32,9 @@ that fit your existing automations; use a script if one button must perform seve
 
 ## Add or subtract time
 
-For a running timer, `timer.change` can add or subtract a duration. It cannot raise the remaining
-time above the duration used to start the timer, and it does not work while paused. For example,
-adding 15 minutes immediately after starting a 30-minute timer exceeds that limit.
+`timer.change` adds or subtracts time while a timer is active. In Home Assistant 2026.12 and newer,
+you can add 15 minutes immediately after starting a 30-minute timer. In 2026.11 and older, that
+exceeds the cap of 30 minutes. Resume a paused timer before using the action.
 
 The [button reference](https://github.com/JustBeanie/timer-panel-card/wiki/Configuration#buttons) explains how to call timer actions or
 your own script. The starter examples use the timer dialog for adjustments so they also work

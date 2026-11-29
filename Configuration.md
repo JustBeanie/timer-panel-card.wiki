@@ -75,8 +75,9 @@ running_buttons:
         duration: "00:05:00"
 ```
 
-This works only while the timer is active and only if the resulting remaining time is no greater
-than the duration used to start it. The button stays visible while paused. See
+This works only while the timer is active. In Home Assistant 2026.12 and newer, the action can
+extend the timer beyond its starting duration. In 2026.11 and older, the starting duration is the
+maximum remaining time. The button stays visible while paused. See
 [adjustment limits](https://github.com/JustBeanie/timer-panel-card/wiki/Troubleshooting#add-time-does-not-work) before using it.
 
 ## Display behavior
